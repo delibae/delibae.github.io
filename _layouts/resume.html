@@ -92,8 +92,8 @@
           itemtype="http://schema.org/ScholarlyArticle"
         >
           <h3 class="resume-item-title publication-title" itemprop="name">
-            {% if publication.doi %}<a
-              href="{{ publication.doi }}"
+            {% if publication.doi or publication.url %}<a
+              href="{{ publication.doi | default: publication.url }}"
               itemprop="url"
               >{{ publication.title }}</a
             >{% else %}{{ publication.title }}{% endif %}
@@ -114,7 +114,7 @@
             %} {{ authors_text }}
           </h4>
           <p class="resume-item-copy publication-info">
-            <em>{{ publication.journal }}</em>
+            {% if publication.journal %}<em>{{ publication.journal }}</em>{% endif %}{% if publication.status %}<em>{{ publication.status }}</em>{% endif %}
             {% if publication.volume %}vol. {{ publication.volume }}{% endif
             %}{% if publication.issue %}, no. {{ publication.issue }}{% endif
             %}{% if publication.pages %}, pp. {{ publication.pages }}{% endif %}

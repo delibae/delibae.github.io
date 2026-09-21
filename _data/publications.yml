@@ -1,5 +1,17 @@
 # Publications
 
+- title: "PATCHR: Molecular Structure Inpainting Framework for Protein, RNA, and DNA Complexes Using Template-Constrained Diffusion"
+  authors: "Bae, Hanjin and Kim, Kunwoo and Yoo, Jejoong and Joo, Keehyoung"
+  co_first_authors:
+    - "Bae, Hanjin"
+    - "Kim, Kunwoo"
+  corresponding_authors:
+    - "Yoo, Jejoong"
+    - "Joo, Keehyoung"
+  status: "Submitted"
+  year: "2026"
+  url: "https://github.com/DeepFoldProtein/patchr"
+
 - title: "DeepFold-PLM: Accelerating Protein Structure Prediction via Efficient Homology Search Using Protein Language Models"
   authors: "Kim, Minsoo and Bae, Hanjin and Jo, Gyeongpil and Kim, Kunwoo and Lee, Sung Jong and Yoo, Jejoong and Joo, Keehyoung"
   co_first_authors:
