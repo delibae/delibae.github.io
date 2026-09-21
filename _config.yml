@@ -23,7 +23,7 @@ resume_contact_email: "iwdhanjin@gmail.com"
 # resume_header_contact_info:     "742 Evergreen Terrace, Springfield • 555-7334 • lisasimpson@youremailaddress.com"
 display_header_contact_info: "false"
 
-resume_header_intro: "<p>AI researcher and full-stack software developer specializing in protein structure prediction, large language models, and end-to-end product development. Currently a Visiting Scientist at KIAS and running a freelance software development company serving clients such as DigitalScent and QuantumEye. Co-founder of mefriend.ai (300K+ users). My work spans deep learning research, cloud infrastructure, and production-grade software delivery — from kernel optimization and multi-GPU computing to frontend and backend development.</p>"
+resume_header_intro: "<p>AI researcher and full-stack software developer specializing in protein structure prediction, large language models, and end-to-end product development. Currently a Visiting Scientist at KIAS and running a freelance software development company serving clients such as DigitalScent and QuantumEye. Co-founder of mefriend.ai (300K+ users) and creator of <a href=\"https://github.com/delibae/claude-prism\">Claude Prism</a>, an open-source scientific writing workspace with 1,700+ GitHub stars. My work spans deep learning research, cloud infrastructure, and production-grade software delivery — from kernel optimization and multi-GPU computing to frontend and backend development.</p>"
 
 # use "yes" to display the email contact button,
 # "no" to display an "I'm not looking for work" message,
