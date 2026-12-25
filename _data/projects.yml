@@ -1,6 +1,12 @@
 # Projects
 # uncomment the urls if you wish to display them, and add your own URL
 
+- project: CASP17 (RESIDUDES / RESIDUDES-X groups)
+  role: First Author
+  duration: 2026
+  url: "https://predictioncenter.org/casp17/abstracts_browser.cgi?action=stream_pdf&id=196"
+  description: "Ranked <strong>1st in protein&ndash;nucleic acid complexes</strong> (62 groups), <strong>2nd in non-immune protein complexes</strong> (86 groups), and <strong>2nd in protein&ndash;ligand complexes for pharmaceutical targets</strong> (42 groups) in CASP17, the worldwide blind assessment of structure prediction. First author of the group abstract &ldquo;Protein Complex Structure Prediction with RESIDUDES in CASP17&rdquo;. Built a five-stage pipeline (target survey, stoichiometry determination, sampling, model selection, refinement) that drives five predictors (AlphaFold 3, Protenix-v2, OpenFold3, Boltz-2, ESMFold2) from a single shared input schema with TensorRT/JAX acceleration, combined with structure-grounded stoichiometry, large-scale interface-aware clustering with a learned scorer, and free-energy sampling for ensemble targets &mdash; generating about 1.34 million structures for 156 targets."
+
 - project: Claude Prism
   role: Creator
   duration: February, 2026 &mdash; Present
